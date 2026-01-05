@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Form</title>
+</head>
+<body>
+    <header>
+        <img src="sell-rent-house-building-logos-marketing_440600-1029.avif" alt="">
+        <nav>
+            <ul class="nav__links">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="Form.html">Form</a></li>
+                <li><a href="Tab.html">Tab</a></li>
+            </ul>   
+        </nav>
+        <form action="#" method="get" class="f1">
+            <input type="text" placeholder="Search..." class="inp">
+            <button type="submit" class="button">Trouver</button>
+        </form>
+    </header>
+
+
+    <main>
+        <div class="home-title">
+            <h1 class="head">Contactez-Nous</h1>
+            <p><strong>Veuillez remplir les champs suivants</strong> <span class="obligatoire">(* champs obligatoire)</span></p>
+        </div>
+        
+
+<form>
+    <fieldset class="section">
+        <legend>Vos cordonnees</legend>
+
+      <label for="nom">Nom<span class="obligatoire">*</span> :</label>
+      <input type="text" id="nom" name="nom" required minlength="2" maxlength="15" placeholder="Votre nom"><br><br>
+
+      <label for="prenom">Prénom :</label>
+      <input type="text" id="prenom" name="prenom" minlength="2" maxlength="15" placeholder="Votre prenom"><br><br>
+
+      <label for="naissance">Date de naissance :</label>
+      <input type="date" id="naissance" name="naissance" min="1900-01-01" max="2100-12-31"><br><br>
+
+      <label for="mail">Mail<span class="obligatoire">*</span> :</label>
+      <input type="email" id="mail" name="mail" required placeholder="Votre mail"><br><br>
+
+      <label for="site">Votre site :</label>
+      <input type="url" id="site" name="site"><br><br>
+
+      <label for="code">Code :</label>
+      <input type="text" id="code" name="code"><br><br>
+
+      <label>Genre<span class="obligatoire">*</span> :</label>
+      <input type="radio" name="genre" value="homme" required> Homme
+      <input type="radio" name="genre" value="femme"> Femme<br><br>
+
+      <label for="pays">Pays :</label>
+      <select id="pays" name="pays">
+        <optgroup label="Europe">
+          <option value="france">France</option>
+          <option value="allemagne">Allemagne</option>
+          <option value="italie">Italie</option>
+        </optgroup>
+        <optgroup label="Amérique">
+          <option value="usa">États-Unis</option>
+          <option value="canada">Canada</option>
+        </optgroup>
+        <optgroup label="Asie">
+          <option value="japon">Japon</option>
+          <option value="chine">Chine</option>
+        </optgroup>
+      </select>
+    </fieldset>
+
+    <fieldset class="section">
+        <legend>Vos gouts</legend>
+
+      <input type="checkbox" name="gouts" value="fraise"> Tarte aux fraises à la crème d'amandes<br>
+      <input type="checkbox" name="gouts" value="prune"> Tarte aux prunes<br>
+      <input type="checkbox" name="gouts" value="mirabelle"> Tarte rustique aux mirabelles de Lorraine, noisettes et miel<br><br>
+
+      <textarea name="description" rows="5" cols="40" placeholder="Décrivez vos goûts en détail"></textarea>
+    </fieldset>
+    <fieldset class="section">
+        <legend>Envoyer nous votre photo</legend>
+      <input type="file" name="photo"><br><br>
+      <input type="reset" value="Effacer">
+      <input type="submit" value="Envoyer">
+    </fieldset>
+</form>
+    </main>
+    <footer>
+        <p>
+            <a href="Home.html" class="backH">Home</a>
+        </p>
+        <h6>Copyright©2025</h6>
+        <p>Ghosty</p>
+    </footer>
+</body>
+</html>
